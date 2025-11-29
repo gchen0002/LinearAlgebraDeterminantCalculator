@@ -1,0 +1,18 @@
+*{box-sizing:border-box;font-family:Segoe UI, Roboto, Arial, sans-serif}
+body{padding:20px;background:#f7f9fb;color:#111}
+main{max-width:900px;margin:0 auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,0.08)}
+h1{margin-top:0}
+.controls, .actions{display:flex;gap:8px;align-items:center;margin-bottom:12px}
+#matrix-area{overflow:auto;margin-bottom:12px}
+.matrix{border-collapse:collapse}
+.matrix td{border:1px solid #ddd;padding:4px}
+.matrix input{width:60px}
+#result{padding:8px;background:#eef;border-radius:4px}
+.hidden{display:none}
+pre{white-space:pre-wrap}
+button{cursor:pointer}
+footer{margin-top:18px;font-size:0.9em;color:#555}
+
+/* New styles for result matrix */
+.result-matrix { background: #fff; margin-top: 10px; }
+.result-matrix td { text-align: right; min-width: 60px; padding: 6px; }

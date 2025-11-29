@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Determinant Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Determinant Calculator</h1>
+
+    <!-- Controls -->
+    <section class="controls">
+      <label>Size: <input id="size" type="number" min="2" max="12" value="5" /></label>
+      <button id="generate">Generate</button>
+      <button id="randomize">Randomize</button>
+      <button id="clear">Clear</button>
+    </section>
+
+    <!-- Where the matrix inputs will be inserted by JS -->
+    <section id="matrix-area"></section>
+
+    <!-- Compute actions -->
+    <section class="actions">
+      <button id="compute-expansion">Compute (Laplace)</button>
+      <button id="compute-elimination">Compute (Elimination)</button>
+      <button id="compute-inverse">Compute Inverse</button>
+    </section>
+
+    <!-- Output -->
+    <section id="output">
+      <h2>Result</h2>
+      <div id="result">No computation yet.</div>
+      <details id="steps" class="hidden"><summary>Show steps</summary>
+        <pre id="steps-pre"></pre>
+      </details>
+    </section>
+
+    <footer>
+      <p>Built with plain TypeScript by Guanying Chen</p>
+    </footer>
+  </main>
+
+  <!-- Load the compiled TypeScript (ES module). Build must produce dist/index.js -->
+  <script type="module" src="dist/index.js"></script>
+</body>
+</html>
